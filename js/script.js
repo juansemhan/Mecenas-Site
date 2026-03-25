@@ -1,0 +1,1 @@
+console.log("Sitio Mecenas cargado correctamente");
